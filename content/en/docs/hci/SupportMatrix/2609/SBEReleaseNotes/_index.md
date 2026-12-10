@@ -46,12 +46,16 @@ Solution Builder Extensions (SBE) for Azure Local. Firmware, Driver, and WDAC Su
       <td>12.*.1004.*<br>12.*.1003.*</td>
     </tr>
     <tr>
+      <td>5.0.2609.1513</td>
+      <td><a href="https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=XFGV3">https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=XFGV3</a></td>
+      <td rowspan="2">AX-650<br>AX-750<br>AX-6515<br>AX-7525</td>
+      <td rowspan="2"><a href="{{< relref "docs/hci/supportmatrix/2609/14G-15G_HCI">}}">Azure Local Support Matrix for 14G-15G (2609) | Solutions for Microsoft Azure</a></td>
+      <td rowspan="2">24H2</td>
+      <td rowspan="2">12.*.1004.*<br>12.*.1003.*</td>
+    </tr>
+    <tr>
       <td>5.0.2609.1511</td>
       <td><a href="https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=MD29G">https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=MD29G</a></td>
-      <td>AX-650<br>AX-750<br>AX-6515<br>AX-7525</td>
-      <td><a href="{{< relref "docs/hci/supportmatrix/2609/14G-15G_HCI">}}">Azure Local Support Matrix for 14G-15G (2609) | Solutions for Microsoft Azure</a></td>
-      <td>24H2</td>
-      <td>12.*.1004.*<br>12.*.1003.*</td>
     </tr>
     <tr>
       <td>5.0.2609.1409</td>
@@ -87,6 +91,13 @@ PowerEdge branded servers are supported with Azure Local only when enabled with 
 - Driver and Firmware 2609 Update for 16G platforms.
 - To install this SBE version, deployed Azure Local instances must be running solution version `12.*.1004.*` or `12.*.1003.*`.
 - Fixed the SBE health check failure that reported `A request for this resource from this client is already in progress`. This failure was first introduced in Azure Local solution version 12.2607.1003.73.
+
+### SBE 5.0.2609.1513
+
+- Includes all updates in SBE 5.0.2609.1511, with the following changes:
+  - Updated SK Hynix SP10x0 NVMe SSD firmware to version 1.5.0.
+  - Updated the Intel X710 driver to version 1.21.68.0. If a newer driver version is installed, it is downgraded to 1.21.68.0.
+  - This SBE version is not visible or installable if SBE 5.0.2609.1511 is already installed on the Azure Local instance.
 
 ### SBE 5.0.2609.1511
 
