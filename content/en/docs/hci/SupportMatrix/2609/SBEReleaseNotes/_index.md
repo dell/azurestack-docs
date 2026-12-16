@@ -97,7 +97,7 @@ PowerEdge branded servers are supported with Azure Local only when enabled with 
 - Includes all updates in SBE 5.0.2609.1511, with the following changes:
   - Updated SK Hynix SP10x0 NVMe SSD firmware to version 1.5.0.
   - Updated the Intel X710 driver to version 1.21.68.0. If a newer driver version is installed, it is downgraded to 1.21.68.0.
-  - This SBE version is not visible or installable if SBE 5.0.2609.1511 is already installed on the Azure Local instance.
+  - If SBE 5.0.2609.1511 is already installed, you do not need to install SBE 5.0.2609.1513 unless the Azure Local instance has Intel X710 NICs or SK Hynix SP10x0 NVMe SSDs.
 
 ### SBE 5.0.2609.1511
 
